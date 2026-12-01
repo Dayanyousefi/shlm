@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Shelem Score</string>
+    <string name="app_title_fa">شلم اسکور</string>
+    <string name="home_nav_label">خانه</string>
+    <string name="history_nav_label">تاریخچه</string>
+    <string name="stats_nav_label">آمار</string>
+    <string name="settings_nav_label">تنظیمات</string>
+    <string name="quick_calc_title">ماشین‌حساب سریع</string>
+    <string name="new_game_title">مسابقه جدید</string>
+    <string name="active_game_title">تابلوی امتیاز</string>
+    <string name="round_entry_title">ثبت دور جدید</string>
+    <string name="round_edit_title">ویرایش دور</string>
+    <string name="cd_app_hero">تصویر کارت‌های بازی شلم</string>
+</resources>
